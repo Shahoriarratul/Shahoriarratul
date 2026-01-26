@@ -10,7 +10,7 @@
 
 I’m a passionate developer who enjoys building modern, scalable web applications and real-world software solutions. I focus on clean code, usability, and learning technologies that matter in production environments.
 
-- 💡 Interested in **full-stack development**, **real-time systems**, and **student-centric tools**
+- 💡 Interested in **full-stack development**, **real-time systems**, and **.NET WEB APP**
 - 🛠️ Experience with both frontend and backend technologies
 - 🌱 Constantly improving my skills through hands-on projects
 
